@@ -1,0 +1,8 @@
+[repository]
+name = "universalos-ground"
+authors = "Jorge-DevES"
+
+[universalos-ground]
+description = ""
+output = "universalos-ground.so"
+build = ["make all"]
